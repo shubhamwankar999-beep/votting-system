@@ -1,0 +1,8 @@
+[
+    {
+        "voter_id": "b1235",
+        "name": "Shubham Wankar",
+        "age": 18,
+        "password": "scrypt:32768:8:1$gXV8eUdhzA7DgOzO$9197fa00a506d71ed8236ffe5ef3177aae12059005b98138d06f6259e889c6c0c38c499963434f4ec0f2d23ab618569f8541e2f58f17cc3899d0de99c9bcb16b"
+    }
+]
